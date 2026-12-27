@@ -1,0 +1,12 @@
+:root{color-scheme:light}
+body{margin:0;background:#2a1b63;color:#1c1539;font:17px/1.6 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 56px}
+.logo{display:block;margin:0 auto 20px;width:min(320px,80vw);height:auto}
+section{background:#fff;border-radius:18px;padding:20px 24px;margin:0 0 18px}
+h1{font-size:28px;line-height:1.2;margin:0 0 4px}
+h2{font-size:19px;margin:22px 0 4px}
+p,ul{margin:6px 0}
+a{color:#4a22b8}
+small{color:#5b5476}
+nav{text-align:center;margin:0 0 18px}
+nav a{color:#ffd45c;margin:0 10px;font-weight:600}
